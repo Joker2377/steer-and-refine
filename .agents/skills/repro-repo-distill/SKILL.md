@@ -35,9 +35,9 @@ Run every top-level CLI script end-to-end on a tiny symlinked subset of real dat
 Run the bundled hygiene script on the distilled repo:
 
 ```bash
-python skills/repro-repo-distill/scripts/check_repo_hygiene.py \
+python .agents/skills/repro-repo-distill/scripts/check_repo_hygiene.py \
   --repo path/to/clean-repo \
-  --exclude skills \
+  --exclude .agents \
   --no-comments
 ```
 

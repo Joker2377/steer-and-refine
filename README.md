@@ -144,17 +144,17 @@ uv run python infer.py \
 
 ## 6. Agent Skills
 
-Two reusable, general-purpose research engineering Agent Skills are packaged under `skills/`:
+Two reusable, general-purpose research engineering Agent Skills are packaged under `.agents/skills/` (auto-discovered by Antigravity IDE and compatible coding agents):
 
-- `skills/code-to-paper/`: Five-phase workflow (`SKILL.md`, `references/writing_checklist.md`, and `scripts/audit_tex.py`) for turning verified ML experiment logs into a clean, formal LaTeX paper and auditing references, citations, comments, overfull boxes, and page limits.
-- `skills/repro-repo-distill/`: Four-phase workflow (`SKILL.md` and `scripts/check_repo_hygiene.py`) for distilling an exploratory research codebase into a minimal `uv` reproducibility repository with numerical equivalence and CLI smoke verification.
+- `.agents/skills/code-to-paper/`: Five-phase workflow (`SKILL.md`, `references/writing_checklist.md`, and `scripts/audit_tex.py`) for turning verified ML experiment logs into a clean, formal LaTeX paper and auditing references, citations, comments, overfull boxes, and page limits.
+- `.agents/skills/repro-repo-distill/`: Four-phase workflow (`SKILL.md` and `scripts/check_repo_hygiene.py`) for distilling an exploratory research codebase into a minimal `uv` reproducibility repository with numerical equivalence and CLI smoke verification.
 
 Example script invocations:
 
 ```bash
-python skills/code-to-paper/scripts/audit_tex.py \
+python .agents/skills/code-to-paper/scripts/audit_tex.py \
   --tex path/to/main.tex --bib path/to/references.bib --log path/to/main.log --pdf path/to/main.pdf --max-pages 12
 
-python skills/repro-repo-distill/scripts/check_repo_hygiene.py \
-  --repo . --exclude skills --no-comments
+python .agents/skills/repro-repo-distill/scripts/check_repo_hygiene.py \
+  --repo . --exclude .agents --no-comments
 ```

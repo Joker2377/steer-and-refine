@@ -36,7 +36,7 @@ Read `references/writing_checklist.md` for full section rules. Core invariants:
 Run the bundled audit script on your compiled manuscript:
 
 ```bash
-python skills/code-to-paper/scripts/audit_tex.py \
+python .agents/skills/code-to-paper/scripts/audit_tex.py \
   --tex path/to/main.tex \
   --bib path/to/references.bib \
   --log path/to/main.log \

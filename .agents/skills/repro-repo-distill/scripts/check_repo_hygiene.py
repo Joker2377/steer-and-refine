@@ -66,7 +66,7 @@ def _check_caches(repo: Path) -> list[str]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo", type=Path, required=True)
-    parser.add_argument("--exclude", nargs="*", default=["skills"])
+    parser.add_argument("--exclude", nargs="*", default=[".agents"])
     parser.add_argument("--no-comments", action="store_true")
     parser.add_argument("--skip-cli-help", action="store_true")
     args = parser.parse_args()
