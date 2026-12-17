@@ -1,7 +1,7 @@
 # Steer-and-Refine
 
 ![Architecture Overview](assets/architecture.png)
-*Overview of Steer-and-Refine: (a) inference-time bidirectional control over a frozen IVIF backbone via scalar $u \in [-1, 1]$, (b) Stage 1 pre-fusion steering direction and asymmetric endpoint step selection, and (c) Stage 2 control-matched quadratic decoder refinement.*
+*Overview of Steer-and-Refine: (a) inference-time bidirectional control over a frozen IVIF backbone via scalar `u ∈ [-1, 1]`, (b) Stage 1 pre-fusion steering direction and asymmetric endpoint step selection, and (c) Stage 2 control-matched quadratic decoder refinement.*
 
 ![Qualitative Smoke Comparison](assets/qualitative_smoke.png)
 *Zero-shot bidirectional control across four frozen backbones (DenseFuse, CDDFuse, Text-IF, SIBA) on an unseen TNO smoke scene.*
